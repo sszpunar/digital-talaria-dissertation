@@ -1,0 +1,11 @@
+# Direct runtime dependencies of src/, pinned to the versions the study ran on.
+# Transitive packages (h5py, protobuf, threadpoolctl, ...) are resolved by pip.
+joblib==1.5.3
+keras==3.14.0
+numpy==2.4.4
+pandas==3.0.2
+psutil==7.2.2
+scikit-learn==1.8.0
+scipy==1.17.1
+tensorflow==2.21.0
+xgboost==3.2.0

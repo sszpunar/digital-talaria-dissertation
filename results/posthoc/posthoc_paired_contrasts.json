@@ -1,0 +1,571 @@
+{
+ "script": "posthoc_paired_contrasts.py",
+ "note": "post hoc, exploratory; pair fixed, no re-selection",
+ "B": 2000,
+ "members": {
+  "C300-turnover": {
+   "confirmatory": {
+    "type_blind-ll - type_blind": {
+     "point": 14.62365021657547,
+     "interval": [
+      14.019611169565056,
+      15.231399180473845
+     ]
+    },
+    "xgb - type_blind-ll": {
+     "point": -0.9068158516663516,
+     "interval": [
+      -2.8179034379973844,
+      1.9712832181000937
+     ]
+    },
+    "xgb - xgb-fixed": {
+     "point": -7.992233506972298,
+     "interval": [
+      -10.819898521440845,
+      -4.55742873513847
+     ]
+    },
+    "logreg - xgb": {
+     "point": -8.933264302842758,
+     "interval": [
+      -11.806268165908818,
+      -7.112404858932755
+     ]
+    }
+   },
+   "subsample": {
+    "oracle - type_blind": {
+     "point": 12.821113766568715,
+     "interval": [
+      11.142629383693697,
+      14.710070609677516
+     ]
+    },
+    "xgb - oracle": {
+     "point": -0.45719292186538496,
+     "interval": [
+      -2.879863094524899,
+      2.1957079816262297
+     ]
+    },
+    "TFN - oracle": {
+     "point": 3.8291213326454,
+     "interval": [
+      1.4712437314031406,
+      6.030478275957445
+     ]
+    },
+    "two_tower - oracle": {
+     "point": 6.832191515670274,
+     "interval": [
+      3.3319276280407735,
+      10.136110620552682
+     ]
+    },
+    "sasrec - oracle": {
+     "point": 3.6916201918351135,
+     "interval": [
+      -3.191561830559664,
+      10.717030547816513
+     ]
+    },
+    "transformer - oracle": {
+     "point": 7.646525725176161,
+     "interval": [
+      2.553646650955048,
+      11.650169031173776
+     ]
+    },
+    "type_blind - ceiling-open": {
+     "point": 3.2546599344605056,
+     "interval": [
+      2.7284011799432335,
+      3.8287924355303087
+     ]
+    },
+    "type_blind-ll - type_blind": {
+     "point": 13.310122515003513,
+     "interval": [
+      11.61563059808682,
+      15.025490034463157
+     ]
+    }
+   },
+   "open_ceiling_faster_than_floor_in_every_resample": true,
+   "n_confirmatory": 3000,
+   "n_subsample": 300,
+   "seconds": 10.1
+  },
+  "C300-monotone": {
+   "confirmatory": {
+    "type_blind-ll - type_blind": {
+     "point": 45.539171004350465,
+     "interval": [
+      44.6043408355074,
+      46.43319728712744
+     ]
+    },
+    "xgb - type_blind-ll": {
+     "point": -24.937558792630625,
+     "interval": [
+      -28.335885016995412,
+      -20.838945949749153
+     ]
+    },
+    "xgb - xgb-fixed": {
+     "point": -4.898988474668727,
+     "interval": [
+      -7.943523600996298,
+      -1.421507539939342
+     ]
+    },
+    "logreg - xgb": {
+     "point": -11.298661837271652,
+     "interval": [
+      -15.537806593523925,
+      -7.880712282814271
+     ]
+    }
+   },
+   "subsample": {
+    "oracle - type_blind": {
+     "point": 19.715240482387344,
+     "interval": [
+      17.58073520226782,
+      21.926291867034216
+     ]
+    },
+    "xgb - oracle": {
+     "point": 0.4632034728953158,
+     "interval": [
+      -3.787545933734094,
+      5.54320975275948
+     ]
+    },
+    "TFN - oracle": {
+     "point": 2.652438986341622,
+     "interval": [
+      -1.656295318534606,
+      7.518041564696078
+     ]
+    },
+    "two_tower - oracle": {
+     "point": 2.265989516835589,
+     "interval": [
+      -0.10071129945337985,
+      4.706893059974223
+     ]
+    },
+    "sasrec - oracle": {
+     "point": 0.4162016099315906,
+     "interval": [
+      -1.5927806820637982,
+      2.4309731599809417
+     ]
+    },
+    "transformer - oracle": {
+     "point": 1.8215278351764255,
+     "interval": [
+      -2.618880124882267,
+      6.101396821031909
+     ]
+    },
+    "type_blind - ceiling-open": {
+     "point": 0.6627969773019231,
+     "interval": [
+      0.571883277713502,
+      0.7612662829802388
+     ]
+    },
+    "type_blind-ll - type_blind": {
+     "point": 44.53930753808493,
+     "interval": [
+      41.968540561427055,
+      47.19177815970323
+     ]
+    }
+   },
+   "open_ceiling_faster_than_floor_in_every_resample": true,
+   "n_confirmatory": 3000,
+   "n_subsample": 300,
+   "seconds": 9.0
+  },
+  "C350-turnover": {
+   "confirmatory": {
+    "type_blind-ll - type_blind": {
+     "point": 16.22255630288896,
+     "interval": [
+      15.528711149950286,
+      16.900462381080374
+     ]
+    },
+    "xgb - type_blind-ll": {
+     "point": -3.6901877099921876,
+     "interval": [
+      -7.149443088029909,
+      0.0069091749572758624
+     ]
+    },
+    "xgb - xgb-fixed": {
+     "point": -9.687047067582512,
+     "interval": [
+      -13.906394717304982,
+      -5.15531933354295
+     ]
+    },
+    "logreg - xgb": {
+     "point": -6.1483608090394455,
+     "interval": [
+      -9.731222237877926,
+      -2.7686073567335088
+     ]
+    }
+   },
+   "subsample": {
+    "oracle - type_blind": {
+     "point": 13.54080282598943,
+     "interval": [
+      11.522220053239954,
+      15.68396817867384
+     ]
+    },
+    "xgb - oracle": {
+     "point": -1.9813970073873861,
+     "interval": [
+      -5.369492715062009,
+      1.6146496140124724
+     ]
+    },
+    "TFN - oracle": {
+     "point": 3.9978492631979634,
+     "interval": [
+      1.0053171026797514,
+      6.923204297407791
+     ]
+    },
+    "two_tower - oracle": {
+     "point": 5.530748737812019,
+     "interval": [
+      2.372372996401208,
+      8.63059534234637
+     ]
+    },
+    "sasrec - oracle": {
+     "point": 7.3535301475556025,
+     "interval": [
+      3.2224168879521926,
+      13.415260822250218
+     ]
+    },
+    "transformer - oracle": {
+     "point": 6.5788697881095,
+     "interval": [
+      2.1638303825023857,
+      11.081996637466446
+     ]
+    },
+    "type_blind - ceiling-open": {
+     "point": 2.895153207428848,
+     "interval": [
+      2.308492998691179,
+      3.604862890685598
+     ]
+    },
+    "type_blind-ll - type_blind": {
+     "point": 14.919630283096808,
+     "interval": [
+      13.062013117041152,
+      16.906468690919862
+     ]
+    }
+   },
+   "open_ceiling_faster_than_floor_in_every_resample": true,
+   "n_confirmatory": 3000,
+   "n_subsample": 300,
+   "seconds": 8.9
+  },
+  "C350-monotone": {
+   "confirmatory": {
+    "type_blind-ll - type_blind": {
+     "point": 46.268777616069656,
+     "interval": [
+      45.36553478772745,
+      47.163643583321765
+     ]
+    },
+    "xgb - type_blind-ll": {
+     "point": -28.66999097238181,
+     "interval": [
+      -30.761131413905005,
+      -26.21346826598855
+     ]
+    },
+    "xgb - xgb-fixed": {
+     "point": -1.98791181157776,
+     "interval": [
+      -3.9673153150627316,
+      0.1327176657513972
+     ]
+    },
+    "logreg - xgb": {
+     "point": -9.504849756400858,
+     "interval": [
+      -11.816056913987381,
+      -7.454926974853127
+     ]
+    }
+   },
+   "subsample": {
+    "oracle - type_blind": {
+     "point": 20.050054227417604,
+     "interval": [
+      17.839959666813076,
+      22.359119751216628
+     ]
+    },
+    "xgb - oracle": {
+     "point": -3.2043711581693515,
+     "interval": [
+      -5.816728436619857,
+      -0.3663885004143122
+     ]
+    },
+    "TFN - oracle": {
+     "point": 2.0869543799867643,
+     "interval": [
+      -1.5230411939462327,
+      6.270125049937774
+     ]
+    },
+    "two_tower - oracle": {
+     "point": 2.057386453122831,
+     "interval": [
+      -2.2876782147751755,
+      6.0641780225692345
+     ]
+    },
+    "sasrec - oracle": {
+     "point": 2.9155613293407896,
+     "interval": [
+      -2.7553489177734347,
+      7.3990596839004805
+     ]
+    },
+    "transformer - oracle": {
+     "point": 3.342451538713817,
+     "interval": [
+      -1.4345044727037675,
+      7.800415653231559
+     ]
+    },
+    "type_blind - ceiling-open": {
+     "point": 0.6531667007927808,
+     "interval": [
+      0.5698351379321138,
+      0.746867419564964
+     ]
+    },
+    "type_blind-ll - type_blind": {
+     "point": 45.26977481513734,
+     "interval": [
+      42.548416280927704,
+      48.04372704634563
+     ]
+    }
+   },
+   "open_ceiling_faster_than_floor_in_every_resample": true,
+   "n_confirmatory": 3000,
+   "n_subsample": 300,
+   "seconds": 8.8
+  },
+  "C400-turnover": {
+   "confirmatory": {
+    "type_blind-ll - type_blind": {
+     "point": 18.1094510550231,
+     "interval": [
+      17.427207324911677,
+      18.79130764593454
+     ]
+    },
+    "xgb - type_blind-ll": {
+     "point": -6.010508399069522,
+     "interval": [
+      -8.35463491879662,
+      -3.747470377737496
+     ]
+    },
+    "xgb - xgb-fixed": {
+     "point": -6.759746749437454,
+     "interval": [
+      -8.723200874841037,
+      -4.800778317791558
+     ]
+    },
+    "logreg - xgb": {
+     "point": -5.527111194517147,
+     "interval": [
+      -7.746046739947294,
+      -3.189749930410179
+     ]
+    }
+   },
+   "subsample": {
+    "oracle - type_blind": {
+     "point": 14.456209990071557,
+     "interval": [
+      12.403220450248515,
+      16.675101226176697
+     ]
+    },
+    "xgb - oracle": {
+     "point": -2.8622610454559663,
+     "interval": [
+      -5.933366735065621,
+      -0.06995249135373498
+     ]
+    },
+    "TFN - oracle": {
+     "point": 4.2689575222862,
+     "interval": [
+      1.3302193904009527,
+      6.923692142423714
+     ]
+    },
+    "two_tower - oracle": {
+     "point": 4.056103491060867,
+     "interval": [
+      1.285488466886855,
+      6.785550013699735
+     ]
+    },
+    "sasrec - oracle": {
+     "point": 6.027149114571216,
+     "interval": [
+      -0.02508904052702689,
+      12.31554650381296
+     ]
+    },
+    "transformer - oracle": {
+     "point": 2.8805165590387105,
+     "interval": [
+      -0.6999523996272472,
+      6.3909454623298005
+     ]
+    },
+    "type_blind - ceiling-open": {
+     "point": 2.512278385804507,
+     "interval": [
+      2.0264431820387814,
+      3.0967225670593987
+     ]
+    },
+    "type_blind-ll - type_blind": {
+     "point": 16.988811441660232,
+     "interval": [
+      15.057694467036196,
+      19.0476483391946
+     ]
+    }
+   },
+   "open_ceiling_faster_than_floor_in_every_resample": true,
+   "n_confirmatory": 3000,
+   "n_subsample": 300,
+   "seconds": 8.9
+  },
+  "C400-monotone": {
+   "confirmatory": {
+    "type_blind-ll - type_blind": {
+     "point": 44.03545820050715,
+     "interval": [
+      43.1741063636881,
+      44.83420835759668
+     ]
+    },
+    "xgb - type_blind-ll": {
+     "point": -27.940565748191148,
+     "interval": [
+      -29.356683924618032,
+      -26.35272818532507
+     ]
+    },
+    "xgb - xgb-fixed": {
+     "point": -1.5477042136595855,
+     "interval": [
+      -3.7061302789476143,
+      1.542470541949123
+     ]
+    },
+    "logreg - xgb": {
+     "point": -7.72729874549043,
+     "interval": [
+      -9.251230412845416,
+      -6.362191540317022
+     ]
+    }
+   },
+   "subsample": {
+    "oracle - type_blind": {
+     "point": 20.569681067274132,
+     "interval": [
+      18.36282631925401,
+      23.107742310878436
+     ]
+    },
+    "xgb - oracle": {
+     "point": -5.11445267067154,
+     "interval": [
+      -7.3340290942481685,
+      -2.8895124869950193
+     ]
+    },
+    "TFN - oracle": {
+     "point": -0.9330820123607282,
+     "interval": [
+      -5.057048755347677,
+      3.2777896545879983
+     ]
+    },
+    "two_tower - oracle": {
+     "point": 1.7744675490251893,
+     "interval": [
+      -0.8285053123656383,
+      4.535786980064213
+     ]
+    },
+    "sasrec - oracle": {
+     "point": 4.999218166578316,
+     "interval": [
+      -2.8793683100168774,
+      10.710091590061454
+     ]
+    },
+    "transformer - oracle": {
+     "point": 3.194677431505056,
+     "interval": [
+      -0.09730160256613088,
+      6.923725371925678
+     ]
+    },
+    "type_blind - ceiling-open": {
+     "point": 0.48989173586687684,
+     "interval": [
+      0.3640031823219232,
+      0.640637333759534
+     ]
+    },
+    "type_blind-ll - type_blind": {
+     "point": 42.95530656095286,
+     "interval": [
+      40.566286290817416,
+      45.623335698353166
+     ]
+    }
+   },
+   "open_ceiling_faster_than_floor_in_every_resample": true,
+   "n_confirmatory": 3000,
+   "n_subsample": 300,
+   "seconds": 8.8
+  }
+ }
+}

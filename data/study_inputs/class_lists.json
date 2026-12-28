@@ -1,0 +1,56 @@
+{
+ "schema": "talaria-class-lists",
+ "status": "FILED",
+ "fixed": [
+  "type_blind",
+  "logreg",
+  "logreg-interaction",
+  "xgb-fixed"
+ ],
+ "adaptive": [
+  "TFN",
+  "xgb",
+  "two_tower",
+  "sasrec",
+  "transformer"
+ ],
+ "universal": [
+  "type_blind"
+ ],
+ "talaria": [
+  "TFN"
+ ],
+ "excluded": [
+  "TFN-replicate",
+  "TFN-noB",
+  "TFN-noG",
+  "TFN-noUq",
+  "TFN-noMh",
+  "TFN-noS",
+  "TFN-noA",
+  "TFN-B",
+  "TFN-no-fitness",
+  "TFN-no-constraint",
+  "logreg-interaction-shared",
+  "type_blind-ll"
+ ],
+ "substitutes": [
+  [
+   "type_blind",
+   "type_blind-ll"
+  ],
+  [
+   "TFN",
+   "TFN-noG"
+  ]
+ ],
+ "outside_class_lists": [
+  "heuristic",
+  "oracle",
+  "ceiling-open",
+  "ceiling-closed"
+ ],
+ "notes": {
+  "logreg": "fixed, control: ties or rounding"
+ }
+}

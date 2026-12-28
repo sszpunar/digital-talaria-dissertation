@@ -1,0 +1,52 @@
+{
+  "cohort_size": 3000,
+  "draw_order": {
+    "independence": "every stream is keyed on the seed and one runner's index or id, and none is shared between runners, so build_profiles(n) is the first n runners of build_profiles(N)",
+    "runners": "index 0 to cohort_size - 1 ascending; runner_id is r{index:05d}",
+    "streams": {
+      "demographic": {
+        "name": "talaria:demographics",
+        "rng": "uniforms from hashlib.sha256(f'{key}|{block}'), each 8-byte big-endian word v giving (v + 0.5) / 2**64; key as built in latent_population"
+      },
+      "latent": {
+        "name": "talaria:latent-population",
+        "rng": "uniforms from hashlib.sha256(f'{key}|{block}'), each 8-byte big-endian word v giving (v + 0.5) / 2**64; key as built in latent_population"
+      },
+      "main": {
+        "key": "{seed}|runner|{index}",
+        "rng": "random.Random(int.from_bytes(hashlib.sha256(key.encode('utf-8')).digest(), 'big'))"
+      },
+      "measurement": {
+        "name": "talaria:measurement-error",
+        "rng": "uniforms from hashlib.sha256(f'{key}|{block}'), each 8-byte big-endian word v giving (v + 0.5) / 2**64; key as built in latent_population"
+      },
+      "non_vo2_performance": {
+        "draw": "normalvariate(0, 1), redrawn while |z| exceeds the truncation; factor exp(non_vo2_performance_sd * z)",
+        "key": "{seed}|non_vo2_performance|{runner_id}",
+        "rng": "random.Random(int.from_bytes(hashlib.sha256(key.encode('utf-8')).digest(), 'big'))"
+      },
+      "prior_injury": {
+        "name": "talaria:prior-injury",
+        "rng": "uniforms from hashlib.sha256(f'{key}|{block}'), each 8-byte big-endian word v giving (v + 0.5) / 2**64; key as built in latent_population"
+      }
+    },
+    "within_a_stream": "fixed by the source files hashed under source_sha256"
+  },
+  "generation_seed": 20261027,
+  "non_vo2_performance_sd": 0.09,
+  "non_vo2_performance_sd_status": "status quo, not an operating point",
+  "non_vo2_performance_truncation_sd": 2.0,
+  "outputs_method": "file bytes as written, LF line endings",
+  "outputs_sha256": {
+    "profiles.csv": "1f64521965f40a62e5f61b3d7aad2b31055ca8605a35c7238c40bab93153fdbc",
+    "profiles.json": "8b6ba7af45b406762bb4aea4b5988caf2c2968ff6abfab047f5030d9d45e5ad8"
+  },
+  "python": "CPython 3.11.4",
+  "source_sha256": {
+    "src/data_gen/daniels.py": "a01be88689fafdd202d256ad9631632823f6d6ca927845ef7f43573f6a312bf6",
+    "src/data_gen/latent_population.py": "5674fd91036043ae2d4a187c252413533a60565fc68e73515a96c26488a483f6",
+    "src/data_gen/profile_generator.py": "4ed0880835c2b26087269d6135c65d6a06fcde925e81593724c78cde9bb778da"
+  },
+  "source_sha256_method": "file text with CRLF normalised to LF",
+  "written_by": "src.data_gen.profile_generator.generate_cohort, at generation time"
+}

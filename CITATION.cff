@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the dissertation."
+title: "Digital Talaria: The Adaptivity Gap, Environment Headroom, and the Cost of a Proxy Objective in Simulated Marathon Training-Plan Recommendation"
+type: software
+authors:
+  - family-names: Szpunar
+    given-names: Sean Eben Aloysius
+repository-code: "https://github.com/sszpunar/digital-talaria-dissertation"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-28"
+preferred-citation:
+  type: thesis
+  thesis-type: "Doctoral dissertation"
+  title: "Digital Talaria: The Adaptivity Gap, Environment Headroom, and the Cost of a Proxy Objective in Simulated Marathon Training-Plan Recommendation"
+  authors:
+    - family-names: Szpunar
+      given-names: Sean Eben Aloysius
+  institution:
+    name: "National University"
+  year: 2026

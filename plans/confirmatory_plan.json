@@ -1,0 +1,1079 @@
+{
+ "phases": [
+  {
+   "after": [],
+   "kind": "searches",
+   "name": "rungs",
+   "units": [
+    {
+     "after": [],
+     "id": "type_blind:C300-turnover",
+     "member": "C300-turnover",
+     "out": "data/study_run/schedules/type_blind/C300-turnover.json",
+     "search": "type_blind"
+    },
+    {
+     "after": [],
+     "id": "type_blind:C300-monotone",
+     "member": "C300-monotone",
+     "out": "data/study_run/schedules/type_blind/C300-monotone.json",
+     "search": "type_blind"
+    },
+    {
+     "after": [],
+     "id": "type_blind:C350-turnover",
+     "member": "C350-turnover",
+     "out": "data/study_run/schedules/type_blind/C350-turnover.json",
+     "search": "type_blind"
+    },
+    {
+     "after": [],
+     "id": "type_blind:C350-monotone",
+     "member": "C350-monotone",
+     "out": "data/study_run/schedules/type_blind/C350-monotone.json",
+     "search": "type_blind"
+    },
+    {
+     "after": [],
+     "id": "type_blind:C400-turnover",
+     "member": "C400-turnover",
+     "out": "data/study_run/schedules/type_blind/C400-turnover.json",
+     "search": "type_blind"
+    },
+    {
+     "after": [],
+     "id": "type_blind:C400-monotone",
+     "member": "C400-monotone",
+     "out": "data/study_run/schedules/type_blind/C400-monotone.json",
+     "search": "type_blind"
+    },
+    {
+     "after": [],
+     "id": "type_blind-ll:C300-turnover",
+     "member": "C300-turnover",
+     "out": "data/study_run/schedules/type_blind_ll/C300-turnover.json",
+     "search": "type_blind-ll"
+    },
+    {
+     "after": [],
+     "id": "type_blind-ll:C300-monotone",
+     "member": "C300-monotone",
+     "out": "data/study_run/schedules/type_blind_ll/C300-monotone.json",
+     "search": "type_blind-ll"
+    },
+    {
+     "after": [],
+     "id": "type_blind-ll:C350-turnover",
+     "member": "C350-turnover",
+     "out": "data/study_run/schedules/type_blind_ll/C350-turnover.json",
+     "search": "type_blind-ll"
+    },
+    {
+     "after": [],
+     "id": "type_blind-ll:C350-monotone",
+     "member": "C350-monotone",
+     "out": "data/study_run/schedules/type_blind_ll/C350-monotone.json",
+     "search": "type_blind-ll"
+    },
+    {
+     "after": [],
+     "id": "type_blind-ll:C400-turnover",
+     "member": "C400-turnover",
+     "out": "data/study_run/schedules/type_blind_ll/C400-turnover.json",
+     "search": "type_blind-ll"
+    },
+    {
+     "after": [],
+     "id": "type_blind-ll:C400-monotone",
+     "member": "C400-monotone",
+     "out": "data/study_run/schedules/type_blind_ll/C400-monotone.json",
+     "search": "type_blind-ll"
+    },
+    {
+     "after": [
+      "type_blind:C300-turnover"
+     ],
+     "floor": "data/study_run/schedules/type_blind/C300-turnover.json",
+     "id": "ceiling-open:C300-turnover",
+     "member": "C300-turnover",
+     "out": "data/study_run/schedules/rungs/C300-turnover.json",
+     "search": "ceiling-open"
+    },
+    {
+     "after": [
+      "type_blind:C300-monotone"
+     ],
+     "floor": "data/study_run/schedules/type_blind/C300-monotone.json",
+     "id": "ceiling-open:C300-monotone",
+     "member": "C300-monotone",
+     "out": "data/study_run/schedules/rungs/C300-monotone.json",
+     "search": "ceiling-open"
+    },
+    {
+     "after": [
+      "type_blind:C350-turnover"
+     ],
+     "floor": "data/study_run/schedules/type_blind/C350-turnover.json",
+     "id": "ceiling-open:C350-turnover",
+     "member": "C350-turnover",
+     "out": "data/study_run/schedules/rungs/C350-turnover.json",
+     "search": "ceiling-open"
+    },
+    {
+     "after": [
+      "type_blind:C350-monotone"
+     ],
+     "floor": "data/study_run/schedules/type_blind/C350-monotone.json",
+     "id": "ceiling-open:C350-monotone",
+     "member": "C350-monotone",
+     "out": "data/study_run/schedules/rungs/C350-monotone.json",
+     "search": "ceiling-open"
+    },
+    {
+     "after": [
+      "type_blind:C400-turnover"
+     ],
+     "floor": "data/study_run/schedules/type_blind/C400-turnover.json",
+     "id": "ceiling-open:C400-turnover",
+     "member": "C400-turnover",
+     "out": "data/study_run/schedules/rungs/C400-turnover.json",
+     "search": "ceiling-open"
+    },
+    {
+     "after": [
+      "type_blind:C400-monotone"
+     ],
+     "floor": "data/study_run/schedules/type_blind/C400-monotone.json",
+     "id": "ceiling-open:C400-monotone",
+     "member": "C400-monotone",
+     "out": "data/study_run/schedules/rungs/C400-monotone.json",
+     "search": "ceiling-open"
+    }
+   ]
+  },
+  {
+   "after": [],
+   "beside": "rungs",
+   "cohort": "study",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "logreg-interaction-shared"
+   ],
+   "kind": "matrix",
+   "member": "C300-turnover",
+   "name": "fill:study:C300-turnover",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection"
+  },
+  {
+   "after": [],
+   "beside": "rungs",
+   "cohort": "study",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "logreg-interaction-shared"
+   ],
+   "kind": "matrix",
+   "member": "C300-monotone",
+   "name": "fill:study:C300-monotone",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection"
+  },
+  {
+   "after": [],
+   "beside": "rungs",
+   "cohort": "study",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "logreg-interaction-shared"
+   ],
+   "kind": "matrix",
+   "member": "C350-turnover",
+   "name": "fill:study:C350-turnover",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection"
+  },
+  {
+   "after": [],
+   "beside": "rungs",
+   "cohort": "study",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "logreg-interaction-shared"
+   ],
+   "kind": "matrix",
+   "member": "C350-monotone",
+   "name": "fill:study:C350-monotone",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection"
+  },
+  {
+   "after": [],
+   "beside": "rungs",
+   "cohort": "study",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "logreg-interaction-shared"
+   ],
+   "kind": "matrix",
+   "member": "C400-turnover",
+   "name": "fill:study:C400-turnover",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection"
+  },
+  {
+   "after": [],
+   "beside": "rungs",
+   "cohort": "study",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "logreg-interaction-shared"
+   ],
+   "kind": "matrix",
+   "member": "C400-monotone",
+   "name": "fill:study:C400-monotone",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection"
+  },
+  {
+   "after": [
+    "rungs"
+   ],
+   "cohort": "study",
+   "configs": [
+    "type_blind",
+    "ceiling-open",
+    "ceiling-closed",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C300-turnover",
+   "name": "study:C300-turnover",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "study:C300-turnover",
+    "fill:study:C300-turnover"
+   ],
+   "cohort": "confirmatory",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "type_blind",
+    "logreg-interaction-shared",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C300-turnover",
+   "name": "confirmatory:C300-turnover",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "store": "data/confirmatory/C300-turnover",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "rungs"
+   ],
+   "cohort": "study",
+   "configs": [
+    "type_blind",
+    "ceiling-open",
+    "ceiling-closed",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C300-monotone",
+   "name": "study:C300-monotone",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "study:C300-monotone",
+    "fill:study:C300-monotone"
+   ],
+   "cohort": "confirmatory",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "type_blind",
+    "logreg-interaction-shared",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C300-monotone",
+   "name": "confirmatory:C300-monotone",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "store": "data/confirmatory/C300-monotone",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "rungs"
+   ],
+   "cohort": "study",
+   "configs": [
+    "type_blind",
+    "ceiling-open",
+    "ceiling-closed",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C350-turnover",
+   "name": "study:C350-turnover",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "study:C350-turnover",
+    "fill:study:C350-turnover"
+   ],
+   "cohort": "confirmatory",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "type_blind",
+    "logreg-interaction-shared",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C350-turnover",
+   "name": "confirmatory:C350-turnover",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "store": "data/confirmatory/C350-turnover",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "rungs"
+   ],
+   "cohort": "study",
+   "configs": [
+    "type_blind",
+    "ceiling-open",
+    "ceiling-closed",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C350-monotone",
+   "name": "study:C350-monotone",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "study:C350-monotone",
+    "fill:study:C350-monotone"
+   ],
+   "cohort": "confirmatory",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "type_blind",
+    "logreg-interaction-shared",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C350-monotone",
+   "name": "confirmatory:C350-monotone",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "store": "data/confirmatory/C350-monotone",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "rungs"
+   ],
+   "cohort": "study",
+   "configs": [
+    "type_blind",
+    "ceiling-open",
+    "ceiling-closed",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C400-turnover",
+   "name": "study:C400-turnover",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "study:C400-turnover",
+    "fill:study:C400-turnover"
+   ],
+   "cohort": "confirmatory",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "type_blind",
+    "logreg-interaction-shared",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C400-turnover",
+   "name": "confirmatory:C400-turnover",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "store": "data/confirmatory/C400-turnover",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "rungs"
+   ],
+   "cohort": "study",
+   "configs": [
+    "type_blind",
+    "ceiling-open",
+    "ceiling-closed",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C400-monotone",
+   "name": "study:C400-monotone",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "study:C400-monotone",
+    "fill:study:C400-monotone"
+   ],
+   "cohort": "confirmatory",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "type_blind",
+    "logreg-interaction-shared",
+    "type_blind-ll"
+   ],
+   "kind": "matrix",
+   "member": "C400-monotone",
+   "name": "confirmatory:C400-monotone",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "store": "data/confirmatory/C400-monotone",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "rungs"
+   ],
+   "cohort": "study",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "type_blind",
+    "logreg-interaction-shared",
+    "ceiling-open",
+    "ceiling-closed",
+    "type_blind-ll"
+   ],
+   "f": 0.3,
+   "kind": "matrix",
+   "member": "C350-turnover",
+   "name": "f0.3:C350-turnover",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "rungs"
+   ],
+   "cohort": "study",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "type_blind",
+    "logreg-interaction-shared",
+    "ceiling-open",
+    "ceiling-closed",
+    "type_blind-ll"
+   ],
+   "f": 0.3,
+   "kind": "matrix",
+   "member": "C350-monotone",
+   "name": "f0.3:C350-monotone",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "rungs"
+   ],
+   "cohort": "study",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "type_blind",
+    "logreg-interaction-shared",
+    "ceiling-open",
+    "ceiling-closed",
+    "type_blind-ll"
+   ],
+   "f": 0.6,
+   "kind": "matrix",
+   "member": "C350-turnover",
+   "name": "f0.6:C350-turnover",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "rungs"
+   ],
+   "cohort": "study",
+   "configs": [
+    "logreg",
+    "xgb",
+    "sasrec",
+    "transformer",
+    "two_tower",
+    "xgb-fixed",
+    "logreg-interaction",
+    "TFN",
+    "TFN-noB",
+    "TFN-noG",
+    "TFN-noUq",
+    "TFN-noMh",
+    "TFN-noS",
+    "TFN-noA",
+    "TFN-B",
+    "TFN-no-fitness",
+    "TFN-no-constraint",
+    "TFN-replicate",
+    "heuristic",
+    "oracle",
+    "type_blind",
+    "logreg-interaction-shared",
+    "ceiling-open",
+    "ceiling-closed",
+    "type_blind-ll"
+   ],
+   "f": 0.6,
+   "kind": "matrix",
+   "member": "C350-monotone",
+   "name": "f0.6:C350-monotone",
+   "rung_schedules": "data/study_run/schedules/rungs",
+   "training_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ],
+   "tuning_selection": "data/study_inputs/tuning_selection",
+   "type_blind_ll_schedules": "data/study_run/schedules/type_blind_ll",
+   "type_blind_schedules": "data/study_run/schedules/type_blind"
+  },
+  {
+   "after": [
+    "fill:study:C300-turnover",
+    "fill:study:C300-monotone",
+    "fill:study:C350-turnover",
+    "fill:study:C350-monotone",
+    "fill:study:C400-turnover",
+    "fill:study:C400-monotone",
+    "study:C300-turnover",
+    "confirmatory:C300-turnover",
+    "study:C300-monotone",
+    "confirmatory:C300-monotone",
+    "study:C350-turnover",
+    "confirmatory:C350-turnover",
+    "study:C350-monotone",
+    "confirmatory:C350-monotone",
+    "study:C400-turnover",
+    "confirmatory:C400-turnover",
+    "study:C400-monotone",
+    "confirmatory:C400-monotone",
+    "f0.3:C350-turnover",
+    "f0.3:C350-monotone",
+    "f0.6:C350-turnover",
+    "f0.6:C350-monotone"
+   ],
+   "kind": "commands",
+   "name": "analysis",
+   "units": [
+    {
+     "after": [],
+     "argv": [
+      "-m",
+      "src.evaluation.headline",
+      "--race-day-dir",
+      "data/race_day",
+      "--out",
+      "{out}"
+     ],
+     "id": "headline",
+     "out": "results/study_run/headline.json"
+    },
+    {
+     "after": [],
+     "argv": [
+      "-m",
+      "src.evaluation.descriptive",
+      "--race-day-dir",
+      "data/race_day",
+      "--out",
+      "{out}"
+     ],
+     "id": "descriptive",
+     "out": "results/study_run/descriptive.json"
+    }
+   ]
+  }
+ ],
+ "processes": 8,
+ "race_day_dir": "data/race_day",
+ "schema": "talaria-study-plan",
+ "schema_version": 1
+}

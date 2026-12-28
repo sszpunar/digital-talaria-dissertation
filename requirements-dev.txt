@@ -1,0 +1,5 @@
+# Test and notebook dependencies, on top of the runtime set.
+-r requirements.txt
+pytest==9.1.1
+matplotlib==3.10.9   # notebooks/chapter4_analysis.ipynb
+ipykernel==7.2.0     # Jupyter kernel for the notebook

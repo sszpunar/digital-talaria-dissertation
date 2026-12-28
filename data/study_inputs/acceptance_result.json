@@ -1,0 +1,1591 @@
+{
+ "c": null,
+ "carried": [
+  300.0,
+  350.0,
+  400.0
+ ],
+ "code_marker_sha256": "795cead662cd44c4ad5e85664e03447faa57b31b969f0a3c033110f4e3ffd475",
+ "limb_tables": {
+  "monotone": [
+   {
+    "at_study_slope": {
+     "AT-3": {
+      "defined": true,
+      "passes": true,
+      "value": {
+       "runners": 3000,
+       "runners_at_floor": 0
+      }
+     }
+    },
+    "c": 300.0,
+    "counts": {
+     "AT-3": true,
+     "AT-4": true
+    },
+    "member": "C300-monotone",
+    "passes_in_full": true,
+    "runners": 3000,
+    "slope_dependent": {
+     "AT-4": false
+    },
+    "slopes": {
+     "0.0": {
+      "AT-2 share": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-2b": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 0,
+        "raised": 3000,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 1.0,
+        "tied": 0
+       }
+      }
+     },
+     "0.001": {
+      "AT-2 share": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-2b": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 0,
+        "raised": 3000,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 1.0,
+        "tied": 0
+       }
+      }
+     },
+     "0.002": {
+      "AT-2 share": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-2b": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 0,
+        "raised": 3000,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 1.0,
+        "tied": 0
+       }
+      }
+     }
+    },
+    "world": "monotone"
+   },
+   {
+    "at_study_slope": {
+     "AT-3": {
+      "defined": true,
+      "passes": true,
+      "value": {
+       "runners": 3000,
+       "runners_at_floor": 0
+      }
+     }
+    },
+    "c": 350.0,
+    "counts": {
+     "AT-3": true,
+     "AT-4": true
+    },
+    "member": "C350-monotone",
+    "passes_in_full": true,
+    "runners": 3000,
+    "slope_dependent": {
+     "AT-4": false
+    },
+    "slopes": {
+     "0.0": {
+      "AT-2 share": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-2b": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 0,
+        "raised": 3000,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 1.0,
+        "tied": 0
+       }
+      }
+     },
+     "0.001": {
+      "AT-2 share": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-2b": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 0,
+        "raised": 3000,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 1.0,
+        "tied": 0
+       }
+      }
+     },
+     "0.002": {
+      "AT-2 share": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-2b": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 0,
+        "raised": 3000,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 1.0,
+        "tied": 0
+       }
+      }
+     }
+    },
+    "world": "monotone"
+   },
+   {
+    "at_study_slope": {
+     "AT-3": {
+      "defined": true,
+      "passes": true,
+      "value": {
+       "runners": 3000,
+       "runners_at_floor": 0
+      }
+     }
+    },
+    "c": 400.0,
+    "counts": {
+     "AT-3": true,
+     "AT-4": true
+    },
+    "member": "C400-monotone",
+    "passes_in_full": true,
+    "runners": 3000,
+    "slope_dependent": {
+     "AT-4": false
+    },
+    "slopes": {
+     "0.0": {
+      "AT-2 share": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-2b": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 0,
+        "raised": 3000,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 1.0,
+        "tied": 0
+       }
+      }
+     },
+     "0.001": {
+      "AT-2 share": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-2b": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 0,
+        "raised": 3000,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 1.0,
+        "tied": 0
+       }
+      }
+     },
+     "0.002": {
+      "AT-2 share": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-2b": {
+       "defined": false,
+       "passes": null,
+       "value": {}
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 0,
+          "raised": 3000,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 0,
+        "raised": 3000,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 1.0,
+        "tied": 0
+       }
+      }
+     }
+    },
+    "world": "monotone"
+   }
+  ],
+  "turnover": [
+   {
+    "at_study_slope": {
+     "AT-3": {
+      "defined": true,
+      "passes": true,
+      "value": {
+       "runners": 3000,
+       "runners_at_floor": 0
+      }
+     }
+    },
+    "c": 300.0,
+    "counts": {
+     "AT-2 share": true,
+     "AT-2b": true,
+     "AT-3": true,
+     "AT-4": false
+    },
+    "member": "C300-turnover",
+    "passes_in_full": false,
+    "runners": 3000,
+    "slope_dependent": {
+     "AT-2 share": false,
+     "AT-2b": false,
+     "AT-4": true
+    },
+    "slopes": {
+     "0.0": {
+      "AT-2 share": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "above": 25528,
+        "runner_weeks": 60000,
+        "share_above": 0.42546666666666666
+       }
+      },
+      "AT-2b": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "high_tail_above": 0.58565,
+        "low_tail_below": 0.75945,
+        "runner_weeks": 60000
+       }
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": false,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1100,
+          "raised": 1900,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1573,
+          "raised": 1427,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1368,
+          "raised": 1632,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 1231,
+          "raised": 1769,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1156,
+          "raised": 1844,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 997,
+          "raised": 2003,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 1610,
+        "raised": 1390,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 0.4633333333333333,
+        "tied": 0
+       }
+      }
+     },
+     "0.001": {
+      "AT-2 share": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "above": 25528,
+        "runner_weeks": 60000,
+        "share_above": 0.42546666666666666
+       }
+      },
+      "AT-2b": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "high_tail_above": 0.58565,
+        "low_tail_below": 0.75945,
+        "runner_weeks": 60000
+       }
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": false,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1046,
+          "raised": 1954,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1509,
+          "raised": 1491,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1307,
+          "raised": 1693,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 1183,
+          "raised": 1817,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1099,
+          "raised": 1901,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 955,
+          "raised": 2045,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 1537,
+        "raised": 1463,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 0.4876666666666667,
+        "tied": 0
+       }
+      }
+     },
+     "0.002": {
+      "AT-2 share": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "above": 25528,
+        "runner_weeks": 60000,
+        "share_above": 0.42546666666666666
+       }
+      },
+      "AT-2b": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "high_tail_above": 0.58565,
+        "low_tail_below": 0.75945,
+        "runner_weeks": 60000
+       }
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 995,
+          "raised": 2005,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1449,
+          "raised": 1551,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1247,
+          "raised": 1753,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 1128,
+          "raised": 1872,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1042,
+          "raised": 1958,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 905,
+          "raised": 2095,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 1471,
+        "raised": 1529,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 0.5096666666666667,
+        "tied": 0
+       }
+      }
+     }
+    },
+    "world": "turnover"
+   },
+   {
+    "at_study_slope": {
+     "AT-3": {
+      "defined": true,
+      "passes": true,
+      "value": {
+       "runners": 3000,
+       "runners_at_floor": 0
+      }
+     }
+    },
+    "c": 350.0,
+    "counts": {
+     "AT-2 share": true,
+     "AT-2b": false,
+     "AT-3": true,
+     "AT-4": true
+    },
+    "member": "C350-turnover",
+    "passes_in_full": false,
+    "runners": 3000,
+    "slope_dependent": {
+     "AT-2 share": false,
+     "AT-2b": false,
+     "AT-4": false
+    },
+    "slopes": {
+     "0.0": {
+      "AT-2 share": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "above": 19779,
+        "runner_weeks": 60000,
+        "share_above": 0.32965
+       }
+      },
+      "AT-2b": {
+       "defined": true,
+       "passes": false,
+       "value": {
+        "high_tail_above": 0.48006666666666664,
+        "low_tail_below": 0.8261,
+        "runner_weeks": 60000
+       }
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 851,
+          "raised": 2149,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1239,
+          "raised": 1761,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1063,
+          "raised": 1937,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 944,
+          "raised": 2056,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 892,
+          "raised": 2108,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 776,
+          "raised": 2224,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 1277,
+        "raised": 1723,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 0.5743333333333334,
+        "tied": 0
+       }
+      }
+     },
+     "0.001": {
+      "AT-2 share": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "above": 19779,
+        "runner_weeks": 60000,
+        "share_above": 0.32965
+       }
+      },
+      "AT-2b": {
+       "defined": true,
+       "passes": false,
+       "value": {
+        "high_tail_above": 0.48006666666666664,
+        "low_tail_below": 0.8261,
+        "runner_weeks": 60000
+       }
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 805,
+          "raised": 2195,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1179,
+          "raised": 1821,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1005,
+          "raised": 1995,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 900,
+          "raised": 2100,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 844,
+          "raised": 2156,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 730,
+          "raised": 2270,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 1199,
+        "raised": 1801,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 0.6003333333333334,
+        "tied": 0
+       }
+      }
+     },
+     "0.002": {
+      "AT-2 share": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "above": 19779,
+        "runner_weeks": 60000,
+        "share_above": 0.32965
+       }
+      },
+      "AT-2b": {
+       "defined": true,
+       "passes": false,
+       "value": {
+        "high_tail_above": 0.48006666666666664,
+        "low_tail_below": 0.8261,
+        "runner_weeks": 60000
+       }
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 760,
+          "raised": 2240,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 1113,
+          "raised": 1887,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 952,
+          "raised": 2048,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 853,
+          "raised": 2147,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 804,
+          "raised": 2196,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 681,
+          "raised": 2319,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 1131,
+        "raised": 1869,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 0.623,
+        "tied": 0
+       }
+      }
+     }
+    },
+    "world": "turnover"
+   },
+   {
+    "at_study_slope": {
+     "AT-3": {
+      "defined": true,
+      "passes": true,
+      "value": {
+       "runners": 3000,
+       "runners_at_floor": 0
+      }
+     }
+    },
+    "c": 400.0,
+    "counts": {
+     "AT-2 share": true,
+     "AT-2b": false,
+     "AT-3": true,
+     "AT-4": true
+    },
+    "member": "C400-turnover",
+    "passes_in_full": false,
+    "runners": 3000,
+    "slope_dependent": {
+     "AT-2 share": false,
+     "AT-2b": false,
+     "AT-4": false
+    },
+    "slopes": {
+     "0.0": {
+      "AT-2 share": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "above": 15449,
+        "runner_weeks": 60000,
+        "share_above": 0.25748333333333334
+       }
+      },
+      "AT-2b": {
+       "defined": true,
+       "passes": false,
+       "value": {
+        "high_tail_above": 0.3923833333333333,
+        "low_tail_below": 0.8708166666666667,
+        "runner_weeks": 60000
+       }
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 664,
+          "raised": 2336,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 987,
+          "raised": 2013,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 839,
+          "raised": 2161,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 749,
+          "raised": 2251,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 708,
+          "raised": 2292,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 597,
+          "raised": 2403,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 1018,
+        "raised": 1982,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 0.6606666666666666,
+        "tied": 0
+       }
+      }
+     },
+     "0.001": {
+      "AT-2 share": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "above": 15449,
+        "runner_weeks": 60000,
+        "share_above": 0.25748333333333334
+       }
+      },
+      "AT-2b": {
+       "defined": true,
+       "passes": false,
+       "value": {
+        "high_tail_above": 0.3923833333333333,
+        "low_tail_below": 0.8708166666666667,
+        "runner_weeks": 60000
+       }
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 621,
+          "raised": 2379,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 942,
+          "raised": 2058,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 782,
+          "raised": 2218,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 720,
+          "raised": 2280,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 661,
+          "raised": 2339,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 561,
+          "raised": 2439,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 966,
+        "raised": 2034,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 0.678,
+        "tied": 0
+       }
+      }
+     },
+     "0.002": {
+      "AT-2 share": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "above": 15449,
+        "runner_weeks": 60000,
+        "share_above": 0.25748333333333334
+       }
+      },
+      "AT-2b": {
+       "defined": true,
+       "passes": false,
+       "value": {
+        "high_tail_above": 0.3923833333333333,
+        "low_tail_below": 0.8708166666666667,
+        "runner_weeks": 60000
+       }
+      },
+      "AT-4": {
+       "defined": true,
+       "passes": true,
+       "value": {
+        "disclosed": {
+         "race_day": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 587,
+          "raised": 2413,
+          "t": 140.0,
+          "tied": 0
+         },
+         "t=126": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 888,
+          "raised": 2112,
+          "t": 126.0,
+          "tied": 0
+         },
+         "t=133": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 756,
+          "raised": 2244,
+          "t": 133.0,
+          "tied": 0
+         },
+         "t=139 after": {
+          "after_session": true,
+          "label": "direct",
+          "lowered": 667,
+          "raised": 2333,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=139 before": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 620,
+          "raised": 2380,
+          "t": 139.0,
+          "tied": 0
+         },
+         "t=141": {
+          "after_session": false,
+          "label": "direct",
+          "lowered": 523,
+          "raised": 2477,
+          "t": 141.0,
+          "tied": 0
+         }
+        },
+        "lowered": 914,
+        "raised": 2086,
+        "read_t": 119.0,
+        "runners": 3000,
+        "share_raised": 0.6953333333333334,
+        "tied": 0
+       }
+      }
+     }
+    },
+    "world": "turnover"
+   }
+  ]
+ },
+ "reading": "reported, not gating",
+ "schema": "talaria-acceptance-result",
+ "schema_version": 1,
+ "verdict": "FAIL"
+}

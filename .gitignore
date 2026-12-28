@@ -1,0 +1,40 @@
+# Virtual environments
+venv/
+.venv/
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE folders
+.vscode/
+.idea/
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated data (only the study cohort definition and the study inputs are tracked)
+/data/*
+!/data/profiles/
+!/data/study_inputs/
+
+# Tables written by a rerun
+/results/study_run/
+/results/*.json
+
+# FitRec data files (academic use only; redistribution prohibited)
+/fitrec/*.json
+/fitrec/*.json.gz
+/fitrec/*.npy
+/fitrec/*.csv

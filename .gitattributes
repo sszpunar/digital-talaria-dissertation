@@ -1,0 +1,14 @@
+# The generated cohort and its provenance record are stored exactly as the
+# generator wrote them (LF). Without this, core.autocrlf rewrites them on
+# checkout and the SHA-256 recorded in data/profiles/provenance.json stops
+# matching the file on disk.
+data/profiles/profiles.json -text
+data/profiles/profiles.csv -text
+data/profiles/provenance.json -text
+
+# The src files are stored byte for byte; core.autocrlf would otherwise rewrite their line endings.
+src/** -text
+
+# Read by sha256 or byte for byte.
+data/study_inputs/** -text
+plans/** -text
