@@ -80,3 +80,7 @@ pytest
 ## Not included
 
 The FitRec dataset (Ni, Muhlstein, & McAuley, 2019) is licensed for academic use and may not be redistributed. It is available from its authors at https://cseweb.ucsd.edu/~jmcauley/datasets/fitrec.html.
+
+## License
+
+Code is released under the MIT License (see LICENSE). The data in data/ and the results in results/ are released under the Creative Commons Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
